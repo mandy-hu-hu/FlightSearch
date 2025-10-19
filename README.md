@@ -38,13 +38,12 @@ FlightSearch/
 ### Compile
 ```bash
 javac FlightSearch.java
-java FlightSearch
 ```
 
 ### Run Unit Tests
 ```bash
-javac -cp .:junit-platform-console-standalone-1.10.0.jar *.java
-java -jar junit-platform-console-standalone-1.10.0.jar -cp . --scan-classpath
+javac -cp .:junit-platform-console-standalone-1.10.2.jar *.java
+java -jar junit-platform-console-standalone-1.10.2.jar -cp . --scan-classpath
 ```
 
 Author
